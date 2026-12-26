@@ -10,9 +10,9 @@ def binarySearch (arr, target):
 			return middle
 
 		if arr[middle] < target:
-			low = middle + 1
+			low = middle + 1 # It has to be on the right.
 		else:
-			high = middle - 1
+			high = middle - 1 # it has to be on the left.
 		
 	return -1
 
@@ -58,6 +58,12 @@ def autocomplete(words, prefix):
 		else:
 			results.append(words[index])
 	return results
+
+# So what I've learned from these two functions is one for find start What we're checking for is for the beginning range, so it's like.
+# So it's like we're looking for where we can start From and possibly get every instance of what we're looking for the prefix. 
+# If we happen to find the target that's best for us, depends on what the prefixes and then what auto complete does: It then checks each word from the range that we've selected, starting with. The starting index that startsWith returns.
+#  It would include every occurrence that starts with the prefix. Inside the results array And if it's a forward, it only returns the full world in this results array 
+# Fun stuff (written w voice typing im a bit lazy icl)
 
 
 print(autocomplete(words, "b"))    # ['banana', 'blueberry']
